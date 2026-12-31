@@ -1,0 +1,33 @@
+[deps]
+AdaptiveTestPlots = "d194c7c1-4081-4169-ba52-101f65b44e42"
+CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+ComputerAdaptiveTesting = "5a0d4f34-1f62-4a66-80fe-87aba0485488"
+CondaPkg = "992eb4ea-22a4-4c89-a5bb-47a3300528ab"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+FittedItemBanks = "3f797b09-34e4-41d7-acf6-3302ae3248a5"
+ItemResponseDatasets = "e47bb625-2913-44fb-8b24-b88572ac4ea9"
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+Literate = "98b081ad-f1c9-55d3-8b20-4c87d4299306"
+Makie = "ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a"
+Preferences = "21216c6a-2e73-6563-6e65-726566657250"
+PsychometricsBazaarBase = "b0d9cada-d963-45e9-a4c6-4746243987f1"
+RCall = "6f49c342-dc21-5d91-9882-a32aef131414"
+RIrtWrappers = "3c499bf4-8795-40ff-83c0-5639be88f347"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+UUIDs = "cf7118a7-6976-5b1a-9a39-7adc72f591a4"
+WGLMakie = "276b4fcb-3e11-5398-bf8b-a0c2d153d008"
+
+[compat]
+Documenter = "1"
+FittedItemBanks = "0.8"
+PsychometricsBazaarBase = "0.9"
+julia = "1.13"
+
+# Remove these overrides as compatible versions reach General.
+[sources]
+AdaptiveTestPlots = {url = "https://github.com/JuliaPsychometricsBazaar/AdaptiveTestPlots.jl.git", rev = "5252584e670d08105f30fa20b89e69e76d8b7b1c"}
+ComputerAdaptiveTesting = {url = "https://github.com/JuliaPsychometricsBazaar/ComputerAdaptiveTesting.jl.git", rev = "8f4ddba8c35ecd94219c36033e430718b0d71c72"}
+RIrtWrappers = {url = "https://github.com/JuliaPsychometricsBazaar/RIrtWrappers.jl.git", rev = "1d38455f8d0e3a7d6908fadc461dd6dcbf932684"}
